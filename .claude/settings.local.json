@@ -3,7 +3,15 @@
     "allow": [
       "Bash(git init *)",
       "Bash(git add *)",
-      "Bash(git commit *)"
+      "Bash(git commit *)",
+      "Bash(git remote *)",
+      "Bash(git push *)",
+      "Bash(gh auth *)",
+      "WebFetch(domain:github.com)",
+      "Bash(git clone *)",
+      "Bash(code *)",
+      "Bash(mkdir -p \"C:/Users/LENOVO/examples/my-arduino-project/lib/MPU6050_light\")",
+      "Bash(cp \"C:/Users/LENOVO/AppData/Local/Temp/MPU6050_light/src/MPU6050_light.h\" \"C:/Users/LENOVO/AppData/Local/Temp/MPU6050_light/src/MPU6050_light.cpp\" \"C:/Users/LENOVO/examples/my-arduino-project/lib/MPU6050_light/\")"
     ]
   }
 }

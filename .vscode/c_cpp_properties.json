@@ -10,13 +10,14 @@
             "includePath": [
                 "C:/Users/LENOVO/examples/my-arduino-project/include",
                 "C:/Users/LENOVO/examples/my-arduino-project/src",
+                "C:/Users/LENOVO/examples/my-arduino-project/lib/MPU6050_light",
+                "C:/Users/LENOVO/.platformio/packages/framework-arduino-avr/libraries/Wire/src",
                 "C:/Users/LENOVO/.platformio/packages/framework-arduino-avr/cores/arduino",
                 "C:/Users/LENOVO/.platformio/packages/framework-arduino-avr/variants/standard",
                 "C:/Users/LENOVO/.platformio/packages/framework-arduino-avr/libraries/EEPROM/src",
                 "C:/Users/LENOVO/.platformio/packages/framework-arduino-avr/libraries/HID/src",
                 "C:/Users/LENOVO/.platformio/packages/framework-arduino-avr/libraries/SPI/src",
                 "C:/Users/LENOVO/.platformio/packages/framework-arduino-avr/libraries/SoftwareSerial/src",
-                "C:/Users/LENOVO/.platformio/packages/framework-arduino-avr/libraries/Wire/src",
                 ""
             ],
             "browse": {
@@ -24,13 +25,14 @@
                 "path": [
                     "C:/Users/LENOVO/examples/my-arduino-project/include",
                     "C:/Users/LENOVO/examples/my-arduino-project/src",
+                    "C:/Users/LENOVO/examples/my-arduino-project/lib/MPU6050_light",
+                    "C:/Users/LENOVO/.platformio/packages/framework-arduino-avr/libraries/Wire/src",
                     "C:/Users/LENOVO/.platformio/packages/framework-arduino-avr/cores/arduino",
                     "C:/Users/LENOVO/.platformio/packages/framework-arduino-avr/variants/standard",
                     "C:/Users/LENOVO/.platformio/packages/framework-arduino-avr/libraries/EEPROM/src",
                     "C:/Users/LENOVO/.platformio/packages/framework-arduino-avr/libraries/HID/src",
                     "C:/Users/LENOVO/.platformio/packages/framework-arduino-avr/libraries/SPI/src",
                     "C:/Users/LENOVO/.platformio/packages/framework-arduino-avr/libraries/SoftwareSerial/src",
-                    "C:/Users/LENOVO/.platformio/packages/framework-arduino-avr/libraries/Wire/src",
                     ""
                 ]
             },
